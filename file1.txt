@@ -1,6 +1,4 @@
 mi nuevo archivo
 
 Nueva linea hecha en master
-Nueva linea hecha en rama pruebas
-
-nueva linea ya con el repositorio enlazado
+Linea borrada
